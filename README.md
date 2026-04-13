@@ -1,4 +1,3 @@
-# 👋 Hi, I'm a Java Backend Developer
 🚀 Java Engineer with 5+ years of experience in fintech, building scalable, high-load backend systems and distributed architectures.
 ---
 ## 💼 About Me
@@ -10,7 +9,7 @@
 - 🔧 Strong advocate of event-driven architecture and microservices
 ---
 ## 🧰 Tech Stack
-- Java (8–25), Spring Boot, Spring MVC, Spring Data, Spring Security, Apache Kafka, PostgreSQL, Redis, Hibernate / JPA, Docker, Kubernetes, AWS, Jenkins CI/CD
+- Java 8-25, Spring Boot, Apache Kafka, OracleSQL, PostgreSQL, Apache Ignite, Redis, Gradle, Maven, Hibernate, Spring WebFlux, Jenkins CI/CD, Docker, Kubernetes, Openshift, AWS, Prometheus, Grafana, JUnit, Git, Jira, Confluence
 
 ## 📫 Contact
 - 💬 Open to interesting backend / fintech opportunities
